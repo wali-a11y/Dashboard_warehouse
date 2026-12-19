@@ -1,6 +1,9 @@
 streamlit
 pandas
+numpy
 openpyxl
+plotly
+altair
 
 
-Add requirements.txt
+
